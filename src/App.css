@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+.bBtn{
+  @apply bg-black w-fit text-white px-3 py-1 m-2 rounded mx-auto cursor-pointer hover:bg-[#1414146c]
+}
+
+.input{
+  @apply px-5 py-2 m-3 w-[70vw] border-1 rounded border-blue-200 focus:outline-1 focus:outline-blue-400
+}
+
