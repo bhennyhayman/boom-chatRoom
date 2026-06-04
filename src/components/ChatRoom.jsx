@@ -88,7 +88,7 @@ const ChatRoom = () => {
                     className='min-md:w-200 min-md:mx-auto' 
                     ref={index === allMsgs.length - 1 ? lastMsg : null}>
                         <div className={`flex ${msg.sender !== name ? "flex-row-reverse": ""} items-center`}>
-                          <div className='bg-green-500 text-white w-[80%] rounded mx-3 p-2 my-1'> 
+                          <div className={`${msg.sender == name ? "bg-[#2932b891]" : "bg-[#15d8ce]"} my-0.5 text-white w-[80%] rounded mx-3 p-2 my-1'`} > 
                             <div>{msg.text}</div>
                             <p className='text-[12px] mt-2 text-black'>{new Date(msg.id).toLocaleString().split(",").join("-")}</p>
                           </div>
